@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>timespent</title>
-    <base href="/timespent/wwwroot/" />
+    <base href="/" />
 
     <!-- Start Single Page Apps for GitHub Pages -->
     <script type="text/javascript">
@@ -41,10 +41,10 @@
         // const base = document.createElement("base");
         // base.setAttribute('href', "/");
 
-        var base = document.getElementsByTagName('base')[0]; < !--plus utilisé car créé au dessus-- >
-        //la page par defaut doit avoir une pageroute =/ et pas vide
+        var base = document.getElementsByTagName('base')[0]; //plus utilisé car créé au dessus//
+                            //la page par defaut doit avoir une pageroute =/ et pas vide
 
-        for (let i = 0; i < path.length; i++) {
+                            for (let i = 0; i < path.length; i++) {
             console.log(path[i]);
         }
         if (window.location.host.includes('localhost')) {
@@ -65,8 +65,11 @@
         console.info('controle de balise base');
         console.info(base.href);
     </script>
+   
+    
 
-    <link href="_framework/dotnet.z5lny1g8pi.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-GS95wongOsDPdhLk/SqyIffW7LddAy8J4+PYIlruku0=" />
+    <link href="_framework/dotnet.zj5408a7du.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-H3W3yP0dk8oBhobFEtO4bqMu1T7w48w7XReM2SbSsgc=" />
+
     <link rel="stylesheet" href="lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="css/app.css" />
     <link rel="icon" type="image/png" href="favicon.png" />
@@ -74,23 +77,24 @@
     <link href="manifest.webmanifest" rel="manifest" />
     <link rel="apple-touch-icon" sizes="512x512" href="icon-512.png" />
     <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png" />
+    <script src="js/fileloadsave.js"></script>
     <script type="importmap">{
   "imports": {
     "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.w3qd1tpl0e.js",
     "./_framework/dotnet.native.js": "./_framework/dotnet.native.6ilbvndvcf.js",
     "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.v2rwe8u38b.js",
-    "./_framework/dotnet.js": "./_framework/dotnet.z5lny1g8pi.js"
+    "./_framework/dotnet.js": "./_framework/dotnet.zj5408a7du.js"
   },
   "scopes": {},
   "integrity": {
     "./_framework/blazor.webassembly.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
     "./_framework/blazor.webassembly.w3qd1tpl0e.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
-    "./_framework/dotnet.js": "sha256-GS95wongOsDPdhLk/SqyIffW7LddAy8J4+PYIlruku0=",
+    "./_framework/dotnet.js": "sha256-H3W3yP0dk8oBhobFEtO4bqMu1T7w48w7XReM2SbSsgc=",
     "./_framework/dotnet.native.6ilbvndvcf.js": "sha256-YvNi2Q+yHnXi8iT7ROza0OEWWv2tCpuTI2Ggaeura3U=",
     "./_framework/dotnet.native.js": "sha256-YvNi2Q+yHnXi8iT7ROza0OEWWv2tCpuTI2Ggaeura3U=",
     "./_framework/dotnet.runtime.js": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U=",
     "./_framework/dotnet.runtime.v2rwe8u38b.js": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U=",
-    "./_framework/dotnet.z5lny1g8pi.js": "sha256-GS95wongOsDPdhLk/SqyIffW7LddAy8J4+PYIlruku0="
+    "./_framework/dotnet.zj5408a7du.js": "sha256-H3W3yP0dk8oBhobFEtO4bqMu1T7w48w7XReM2SbSsgc="
   }
 }</script>
 </head>
@@ -109,8 +113,11 @@
         <a href="." class="reload">Reload</a>
         <span class="dismiss">🗙</span>
     </div>
+    <script src = "lib/bootstrap/dist/js/bootstrap.bundle.js"></script>
     <script src="_framework/blazor.webassembly.w3qd1tpl0e.js"></script>
     <script>navigator.serviceWorker.register('service-worker.js', { updateViaCache: 'none' });</script>
+
+
 </body>
 
 </html>

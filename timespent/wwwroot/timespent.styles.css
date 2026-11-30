@@ -9,6 +9,9 @@ main[b-5acqadh1ns] {
     flex: 1;
 }
 
+td[b-5acqadh1ns]{
+    background-color:cadetblue;
+}
 .sidebar[b-5acqadh1ns] {
     background-image: linear-gradient(180deg, rgb(5, 39, 103) 0%, #3a0647 70%);
 }
