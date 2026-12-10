@@ -15,4 +15,9 @@
 }
 window.triggerClick = function (elt) {
     elt.click();
+
+    
+}
+window.RawHtml = function (elt, htmlstring) {
+    elt.innerHTML = htmlstring;
 }
