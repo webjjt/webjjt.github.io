@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "2bQWl1tl",
+  "version": "PaCIrjYl",
   "assets": [
     {
       "hash": "sha256-wR/9luKrtwU05c0gZaFIS8i71M5Vv9RwUaXApxGhg14=",
@@ -246,7 +246,7 @@ self.assetsManifest = {
       "url": "icon-512.png"
     },
     {
-      "hash": "sha256-u7pJnmMHfDzg7w8PvfIn5f0Zd8BuKHds8DF/N7t4kuQ=",
+      "hash": "sha256-V8dx8Z8KnvyLr93tPQX2twKISaMO0GhCuSC6dnvIYeA=",
       "url": "index.html"
     },
     {
