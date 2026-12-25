@@ -1,3 +1,70 @@
+/* /Composants/BandeauProjet.razor.rz.scp.css */
+/* CSS for BandeauProjet component */
+.lengthmin[b-6kqz6ehvwu] {
+    width: 8em;
+}
+.total[b-6kqz6ehvwu]{
+    background-color:aqua;
+}
+.valeur[b-6kqz6ehvwu] {
+    background-color:antiquewhite;
+}
+/* /Composants/Chronoinfo.razor.rz.scp.css */
+/* CSS for Chronoinfo component */
+.action[b-p7a9ac91gd]
+{
+    color:grey;
+}
+.em3[b-p7a9ac91gd]{
+    width:13em;
+}
+.tarifcreated[b-p7a9ac91gd]
+{
+    background-color:aquamarine;
+    color:blue;
+}
+/* /Composants/Edit.razor.rz.scp.css */
+/* CSS for Edit component */
+.targetcss[b-srszmrwpq0]
+{
+    color:gray
+}
+/* /Composants/Entete.razor.rz.scp.css */
+/* CSS for Entete component */
+.tdprojet[b-upsjkry21d]
+{
+    color:chocolate
+}
+.tdnature[b-upsjkry21d] {
+    color:brown
+}
+.tdclient[b-upsjkry21d] {
+    color:darkgreen
+}
+/* /Composants/PeriodeInfo.razor.rz.scp.css */
+/* CSS for PeriodeInfo component */
+.wduree[b-fpaphc6343]
+{
+    
+}
+/* /Composants/Perioderow.razor.rz.scp.css */
+/* CSS for Perioderow component */
+td[b-kyp5eekm51]{
+    padding-left:1em;
+    padding-right:1em;
+}
+th[b-kyp5eekm51]{
+    text-align:center;
+}
+.wphase[b-kyp5eekm51] {
+    width: 10em;
+}
+.wfacturee[b-kyp5eekm51] {
+    width: 7em;
+}
+.wmontant[b-kyp5eekm51] {
+    width: 7em;
+}
 /* /Layout/MainLayout.razor.rz.scp.css */
 .page[b-5acqadh1ns] {
     position: relative;
@@ -7,6 +74,7 @@
 
 main[b-5acqadh1ns] {
     flex: 1;
+    background-color:bisque;
 }
 
 td[b-5acqadh1ns]{
@@ -23,6 +91,9 @@ td[b-5acqadh1ns]{
     height: 3.5rem;
     display: flex;
     align-items: center;
+}
+.bg[b-5acqadh1ns]{
+    background-color:bisque;
 }
 
     .top-row[b-5acqadh1ns]  a, .top-row[b-5acqadh1ns]  .btn-link {
@@ -163,6 +234,26 @@ td[b-5acqadh1ns]{
         overflow-y: auto;
     }
 }
+/* /Pages/Clients.razor.rz.scp.css */
+/* CSS for Clients component */
+th[b-7z7xdfelud]{
+    text-align:center;
+}
 /* /Pages/Nature.razor.rz.scp.css */
-body[b-zgmo4wv347] {
+th[b-zgmo4wv347]{
+    text-align:center;
+}
+/* /Pages/Periodes.razor.rz.scp.css */
+/* CSS for Periodes component */
+td[b-q9cxqzt0n9]{
+    padding-left :5em;
+    padding-right:5em;
+}
+table.jjttable td[b-q9cxqzt0n9] {
+    background-color: lightyellow;
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+.projetname[b-q9cxqzt0n9]{
+    color:antiquewhite
 }
