@@ -5,7 +5,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>timespentx</title>
-    <base href="/timespent/wwwroot/" />
+
+
+    <!--<base href="/timespent/wwwroot/ " />-->
+    <script>
+        var base = document.createElement('base');
+        if (window.location.host.includes('localhost')) {
+            base.setAttribute('href', "/");
+        }
+        else {
+            base.setAttribute('href', "timespent/wwwroot/");
+        }
+    </script>
 
     <!-- Start Single Page Apps for GitHub Pages -->
     <script type="text/javascript">
@@ -40,11 +51,11 @@
         //création de la balise base ici pour éviter des problèmes avec les link rel
         // const base = document.createElement("base");
         // base.setAttribute('href', "/");
+        //var basex = document.getElementsByName('base');
+       // var base = document.getElementsByTagName('base')[0]; //plus utilisé car créé au dessus//
+        //la page par defaut doit avoir une pageroute =/ et pas vide
 
-        var base = document.getElementsByTagName('base')[0]; //plus utilisé car créé au dessus//
-                            //la page par defaut doit avoir une pageroute =/ et pas vide
-
-                            for (let i = 0; i < path.length; i++) {
+        for (let i = 0; i < path.length; i++) {
             console.log(path[i]);
         }
         if (window.location.host.includes('localhost')) {
@@ -65,8 +76,8 @@
         console.info('controle de balise base');
         console.info(base.href);
     </script>
-   
-    
+
+
 
     <link href="_framework/dotnet.4wkxenuygt.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-BNKv4CK1aUERCUwByHzrPZxZ8WifqPAxWOcWC90zW2U=" />
 
