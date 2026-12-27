@@ -1,0 +1,2060 @@
+{
+  "filled": true,
+  "version": 1,
+  "natures": {
+    "nextid": 9,
+    "liste": [
+      {
+        "element": {
+          "name": "Bochemoa entreprise",
+          "child": "client",
+          "childs": "clients",
+          "genre": 0,
+          "apostrophe": 0,
+          "clientids": [
+            0,
+            1,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "id": 0
+      },
+      {
+        "element": {
+          "name": "LDC",
+          "child": "service",
+          "childs": "services",
+          "genre": 0,
+          "apostrophe": 0,
+          "clientids": [
+            2
+          ]
+        },
+        "id": 1
+      },
+      {
+        "element": {
+          "name": "association",
+          "child": "division",
+          "childs": "divisions",
+          "genre": 1,
+          "apostrophe": 0,
+          "clientids": [
+            3,
+            4
+          ]
+        },
+        "id": 0
+      },
+      {
+        "element": {
+          "name": "EXTRAS",
+          "child": "lieu",
+          "childs": "lieux",
+          "genre": 0,
+          "apostrophe": 0,
+          "clientids": []
+        },
+        "id": 1
+      },
+      {
+        "element": {
+          "name": "ploihjoi",
+          "child": null,
+          "childs": null,
+          "genre": 0,
+          "apostrophe": 0,
+          "clientids": []
+        },
+        "id": 2
+      },
+      {
+        "element": {
+          "name": "essai",
+          "child": "bidule",
+          "childs": "bidules",
+          "genre": 0,
+          "apostrophe": 0,
+          "clientids": []
+        },
+        "id": 3
+      },
+      {
+        "element": {
+          "name": "     ",
+          "child": null,
+          "childs": null,
+          "genre": 0,
+          "apostrophe": 0,
+          "clientids": []
+        },
+        "id": 4
+      },
+      {
+        "element": {
+          "name": null,
+          "child": null,
+          "childs": null,
+          "genre": 0,
+          "apostrophe": 0,
+          "clientids": []
+        },
+        "id": 5
+      },
+      {
+        "element": {
+          "name": "dsvfv",
+          "child": null,
+          "childs": null,
+          "genre": 0,
+          "apostrophe": 0,
+          "clientids": []
+        },
+        "id": 6
+      },
+      {
+        "element": {
+          "name": "n,",
+          "child": null,
+          "childs": null,
+          "genre": 0,
+          "apostrophe": 0,
+          "clientids": []
+        },
+        "id": 7
+      },
+      {
+        "element": {
+          "name": "bjkjnj",
+          "child": null,
+          "childs": null,
+          "genre": 0,
+          "apostrophe": 0,
+          "clientids": []
+        },
+        "id": 8
+      }
+    ]
+  },
+  "clients": {
+    "nextid": 13,
+    "liste": [
+      {
+        "element": {
+          "projetids": [
+            0,
+            1,
+            2,
+            10,
+            11,
+            12,
+            13,
+            14,
+            18,
+            19,
+            20,
+            21
+          ],
+          "name": "THERMED x"
+        },
+        "id": 0
+      },
+      {
+        "element": {
+          "projetids": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "name": "ESM"
+        },
+        "id": 1
+      },
+      {
+        "element": {
+          "projetids": [
+            3,
+            4
+          ],
+          "name": "echaffaudage"
+        },
+        "id": 2
+      },
+      {
+        "element": {
+          "projetids": [],
+          "name": "lala"
+        },
+        "id": 3
+      },
+      {
+        "element": {
+          "projetids": [],
+          "name": "titi"
+        },
+        "id": 4
+      },
+      {
+        "element": {
+          "projetids": [
+            9
+          ],
+          "name": "ATELIER AT"
+        },
+        "id": 5
+      },
+      {
+        "element": {
+          "projetids": [],
+          "name": "kk"
+        },
+        "id": 6
+      },
+      {
+        "element": {
+          "projetids": [],
+          "name": null
+        },
+        "id": 7
+      },
+      {
+        "element": {
+          "projetids": [],
+          "name": null
+        },
+        "id": 8
+      },
+      {
+        "element": {
+          "projetids": [],
+          "name": "jjt"
+        },
+        "id": 9
+      },
+      {
+        "element": {
+          "projetids": [
+            15,
+            16,
+            17
+          ],
+          "name": "jjjjjj"
+        },
+        "id": 10
+      },
+      {
+        "element": {
+          "projetids": [],
+          "name": "jjt"
+        },
+        "id": 11
+      },
+      {
+        "element": {
+          "projetids": [
+            22
+          ],
+          "name": "f"
+        },
+        "id": 12
+      }
+    ]
+  },
+  "projets": {
+    "nextid": 23,
+    "liste": [
+      {
+        "element": {
+          "periodeids": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            96,
+            97,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160
+          ],
+          "name": "jaune citron x"
+        },
+        "id": 0
+      },
+      {
+        "element": {
+          "periodeids": [
+            86,
+            87,
+            118,
+            149
+          ],
+          "name": "caravanne"
+        },
+        "id": 1
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "b"
+        },
+        "id": 2
+      },
+      {
+        "element": {
+          "periodeids": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67
+          ],
+          "name": "paris 1"
+        },
+        "id": 3
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "paris 2"
+        },
+        "id": 4
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "Projet test 1"
+        },
+        "id": 5
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "Projet test 2"
+        },
+        "id": 6
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "Pharmacie de Villeneuve Le Compte"
+        },
+        "id": 7
+      },
+      {
+        "element": {
+          "periodeids": [
+            95,
+            98
+          ],
+          "name": "Pharmacie des Aunettes"
+        },
+        "id": 8
+      },
+      {
+        "element": {
+          "periodeids": [
+            116,
+            117
+          ],
+          "name": "Grande Pharmacie de Paris"
+        },
+        "id": 9
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "my project"
+        },
+        "id": 10
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "essai"
+        },
+        "id": 11
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "lll"
+        },
+        "id": 12
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": null
+        },
+        "id": 13
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": null
+        },
+        "id": 14
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "p"
+        },
+        "id": 15
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "p"
+        },
+        "id": 16
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "p"
+        },
+        "id": 17
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": null
+        },
+        "id": 18
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": null
+        },
+        "id": 19
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "bgg"
+        },
+        "id": 20
+      },
+      {
+        "element": {
+          "periodeids": [],
+          "name": "aaa"
+        },
+        "id": 21
+      },
+      {
+        "element": {
+          "periodeids": [
+            115,
+            146,
+            147,
+            148
+          ],
+          "name": "maillard"
+        },
+        "id": 22
+      }
+    ]
+  },
+  "periodes": {
+    "nextid": 161,
+    "liste": [
+      {
+        "element": {
+          "startaction": "2026-12-09T20:27:09",
+          "stopaction": "2026-12-09T20:27:19",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "00:00:10",
+          "elapsedtime": "17.21:00:44.5820000",
+          "dureedecimal": 0.002777777777777778,
+          "facturee": false
+        },
+        "id": 89
+      },
+      {
+        "element": {
+          "startaction": "2026-12-09T20:28:00.271+01:00",
+          "stopaction": "2026-12-10T11:23:20.634+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "14:55:20.3630000",
+          "elapsedtime": "17.20:59:53.3140000",
+          "dureedecimal": 14.922323055555555,
+          "facturee": false
+        },
+        "id": 90
+      },
+      {
+        "element": {
+          "startaction": "2026-12-10T11:33:48.373+01:00",
+          "stopaction": "2026-12-10T11:44:13.739+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:10:25.3660000",
+          "elapsedtime": "17.05:54:05.2130000",
+          "dureedecimal": 0.17371277777777777,
+          "facturee": false
+        },
+        "id": 91
+      },
+      {
+        "element": {
+          "startaction": "2026-12-10T11:44:15.955+01:00",
+          "stopaction": "2026-12-10T11:44:19.578+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:03.6230000",
+          "elapsedtime": "17.05:43:37.6310000",
+          "dureedecimal": 0.001006388888888889,
+          "facturee": false
+        },
+        "id": 92
+      },
+      {
+        "element": {
+          "startaction": "2026-12-10T11:44:25",
+          "stopaction": "2026-12-10T11:59:09",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "00:14:44",
+          "elapsedtime": "17.05:43:28.5860000",
+          "dureedecimal": 0.24555555555555555,
+          "facturee": false
+        },
+        "id": 93
+      },
+      {
+        "element": {
+          "startaction": "2026-12-10T13:44:54",
+          "stopaction": "2026-12-10T16:44:54",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "03:00:00",
+          "elapsedtime": "17.03:42:59.5860000",
+          "dureedecimal": 3,
+          "facturee": false
+        },
+        "id": 94
+      },
+      {
+        "element": {
+          "startaction": "2026-12-10T14:00:00",
+          "stopaction": "2026-12-10T15:00:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 15,
+          "duree": "01:00:00",
+          "elapsedtime": "17.03:27:53.5860000",
+          "dureedecimal": 1,
+          "facturee": false
+        },
+        "id": 95
+      },
+      {
+        "element": {
+          "startaction": "2026-12-10T16:58:14",
+          "stopaction": "2026-12-10T17:03:35",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "00:05:21",
+          "elapsedtime": "17.00:29:39.5870000",
+          "dureedecimal": 0.08916666666666667,
+          "facturee": false
+        },
+        "id": 96
+      },
+      {
+        "element": {
+          "startaction": "2026-12-10T17:03:38.781+01:00",
+          "stopaction": "2026-12-16T21:38:26.582+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "6.04:34:47.8010000",
+          "elapsedtime": "17.00:24:14.8060000",
+          "dureedecimal": 148.57994472222222,
+          "facturee": false
+        },
+        "id": 97
+      },
+      {
+        "element": {
+          "startaction": "2026-12-11T17:36:07",
+          "stopaction": "2026-12-11T18:36:07",
+          "started": true,
+          "stopped": true,
+          "idtarif": 17,
+          "duree": "01:00:00",
+          "elapsedtime": "15.23:51:46.5870000",
+          "dureedecimal": 1,
+          "facturee": true
+        },
+        "id": 98
+      },
+      {
+        "element": {
+          "startaction": "2026-12-16T21:38:33.994+01:00",
+          "stopaction": "2026-12-16T21:38:46.195+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:12.2010000",
+          "elapsedtime": "10.19:49:19.5930000",
+          "dureedecimal": 0.0033891666666666666,
+          "facturee": false
+        },
+        "id": 99
+      },
+      {
+        "element": {
+          "startaction": "2026-12-16T21:39:33.777+01:00",
+          "stopaction": "2026-12-16T21:39:47.857+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "00:00:14.0800000",
+          "elapsedtime": "10.19:48:19.8100000",
+          "dureedecimal": 0.003911111111111111,
+          "facturee": false
+        },
+        "id": 100
+      },
+      {
+        "element": {
+          "startaction": "2026-12-16T21:42:20.393+01:00",
+          "stopaction": "2026-12-16T21:42:27.903+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:07.5100000",
+          "elapsedtime": "10.19:45:33.1950000",
+          "dureedecimal": 0.002086111111111111,
+          "facturee": false
+        },
+        "id": 101
+      },
+      {
+        "element": {
+          "startaction": "2026-12-17T16:24:21.669+01:00",
+          "stopaction": "2026-12-17T18:14:03.386+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "01:49:41.7170000",
+          "elapsedtime": "10.01:03:31.9190000",
+          "dureedecimal": 1.8282547222222223,
+          "facturee": false
+        },
+        "id": 102
+      },
+      {
+        "element": {
+          "startaction": "2026-12-17T18:20:47.21+01:00",
+          "stopaction": "2026-12-17T18:27:18.902+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:06:31.6920000",
+          "elapsedtime": "9.23:07:06.3780000",
+          "dureedecimal": 0.10880333333333334,
+          "facturee": false
+        },
+        "id": 103
+      },
+      {
+        "element": {
+          "startaction": "2026-12-17T18:27:31.008+01:00",
+          "stopaction": "2026-12-17T18:27:40.477+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:09.4690000",
+          "elapsedtime": "9.23:00:22.5800000",
+          "dureedecimal": 0.002630277777777778,
+          "facturee": false
+        },
+        "id": 104
+      },
+      {
+        "element": {
+          "startaction": "2026-12-17T18:27:45.373+01:00",
+          "stopaction": "2026-12-19T15:47:03.282+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "1.21:19:17.9090000",
+          "elapsedtime": "9.23:00:08.2160000",
+          "dureedecimal": 45.32164138888889,
+          "facturee": false
+        },
+        "id": 105
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T15:50:58.725+01:00",
+          "stopaction": "2026-12-19T15:51:08.85+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:10.1250000",
+          "elapsedtime": "8.01:36:54.8640000",
+          "dureedecimal": 0.0028125,
+          "facturee": false
+        },
+        "id": 106
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T15:54:49.604+01:00",
+          "stopaction": "2026-12-19T15:54:54.455+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:04.8510000",
+          "elapsedtime": "8.01:33:03.9850000",
+          "dureedecimal": 0.0013475,
+          "facturee": false
+        },
+        "id": 107
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T16:00:28",
+          "stopaction": "2026-12-19T16:57:57",
+          "started": true,
+          "stopped": true,
+          "idtarif": 19,
+          "duree": "00:57:29",
+          "elapsedtime": "8.01:27:25.5890000",
+          "dureedecimal": 0.9580555555555555,
+          "facturee": false
+        },
+        "id": 108
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T16:54:02.561+01:00",
+          "stopaction": "2026-12-19T16:58:26.663+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:04:24.1020000",
+          "elapsedtime": "8.00:33:51.0280000",
+          "dureedecimal": 0.07336166666666667,
+          "facturee": false
+        },
+        "id": 109
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T16:58:36",
+          "stopaction": "2026-12-19T16:58:51",
+          "started": true,
+          "stopped": true,
+          "idtarif": 21,
+          "duree": "00:00:15",
+          "elapsedtime": "8.00:29:17.5890000",
+          "dureedecimal": 0.004166666666666667,
+          "facturee": false
+        },
+        "id": 110
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T16:59:27.931+01:00",
+          "stopaction": "2026-12-19T17:00:21.518+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:53.5870000",
+          "elapsedtime": "8.00:28:25.6590000",
+          "dureedecimal": 0.014885277777777779,
+          "facturee": false
+        },
+        "id": 111
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T17:00:00",
+          "stopaction": "2026-12-19T17:00:03",
+          "started": true,
+          "stopped": true,
+          "idtarif": 20,
+          "duree": "00:00:03",
+          "elapsedtime": "8.00:27:53.5900000",
+          "dureedecimal": 0.0008333333333333334,
+          "facturee": false
+        },
+        "id": 112
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T18:11:26.89+01:00",
+          "stopaction": "2026-12-19T18:45:05.141+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:33:38.2510000",
+          "elapsedtime": "7.23:16:26.7000000",
+          "dureedecimal": 0.5606252777777778,
+          "facturee": false
+        },
+        "id": 113
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T18:45:17.395+01:00",
+          "stopaction": "2026-12-19T20:59:24.887+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "02:14:07.4920000",
+          "elapsedtime": "7.22:42:36.1950000",
+          "dureedecimal": 2.2354144444444444,
+          "facturee": false
+        },
+        "id": 114
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T19:02:13.321+01:00",
+          "stopaction": "2026-12-22T10:45:16.897+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "2.15:43:03.5760000",
+          "elapsedtime": "7.22:25:40.2700000",
+          "dureedecimal": 63.71766,
+          "facturee": false
+        },
+        "id": 115
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T20:18:39.888+01:00",
+          "stopaction": "2026-12-19T20:18:44.32+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:04.4320000",
+          "elapsedtime": "7.21:09:13.7030000",
+          "dureedecimal": 0.0012311111111111112,
+          "facturee": false
+        },
+        "id": 116
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T20:19:06",
+          "stopaction": "2026-12-19T20:51:49",
+          "started": true,
+          "stopped": true,
+          "idtarif": 18,
+          "duree": "00:32:43",
+          "elapsedtime": "7.21:08:47.5910000",
+          "dureedecimal": 0.5452777777777778,
+          "facturee": false
+        },
+        "id": 117
+      },
+      {
+        "element": {
+          "startaction": "2026-12-19T22:40:11",
+          "stopaction": "2026-12-19T23:40:11",
+          "started": true,
+          "stopped": true,
+          "idtarif": 31,
+          "duree": "01:00:00",
+          "elapsedtime": "7.18:47:42.5910000",
+          "dureedecimal": 1,
+          "facturee": true
+        },
+        "id": 118
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T14:07:00",
+          "stopaction": "2026-12-21T19:59:04",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "05:52:04",
+          "elapsedtime": "6.03:20:53.5910000",
+          "dureedecimal": 5.8677777777777775,
+          "facturee": false
+        },
+        "id": 119
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T19:59:12.905+01:00",
+          "stopaction": "2026-12-21T21:31:50.759+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 21,
+          "duree": "01:32:37.8540000",
+          "elapsedtime": "5.21:28:40.6860000",
+          "dureedecimal": 1.5438483333333333,
+          "facturee": false
+        },
+        "id": 120
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T21:32:31",
+          "stopaction": "2026-12-21T21:32:36",
+          "started": true,
+          "stopped": true,
+          "idtarif": 22,
+          "duree": "00:00:05",
+          "elapsedtime": "5.19:55:22.5920000",
+          "dureedecimal": 0.001388888888888889,
+          "facturee": false
+        },
+        "id": 121
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T22:16:26.382+01:00",
+          "stopaction": "2026-12-21T22:24:12.673+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 21,
+          "duree": "00:07:46.2910000",
+          "elapsedtime": "5.19:11:27.2100000",
+          "dureedecimal": 0.12952527777777778,
+          "facturee": false
+        },
+        "id": 122
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T22:25:00.107+01:00",
+          "stopaction": "2026-12-21T22:28:35.999+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 20,
+          "duree": "00:03:35.8920000",
+          "elapsedtime": "5.19:02:53.4850000",
+          "dureedecimal": 0.05997,
+          "facturee": false
+        },
+        "id": 123
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T22:28:52.682+01:00",
+          "stopaction": "2026-12-21T22:28:58.319+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 21,
+          "duree": "00:00:05.6370000",
+          "elapsedtime": "5.18:59:00.9100000",
+          "dureedecimal": 0.0015658333333333334,
+          "facturee": false
+        },
+        "id": 124
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T22:29:31.563+01:00",
+          "stopaction": "2026-12-21T22:34:40.88+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 21,
+          "duree": "00:05:09.3170000",
+          "elapsedtime": "5.18:58:22.0290000",
+          "dureedecimal": 0.0859213888888889,
+          "facturee": false
+        },
+        "id": 125
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T22:40:11.587+01:00",
+          "stopaction": "2026-12-21T22:40:19.136+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 21,
+          "duree": "00:00:07.5490000",
+          "elapsedtime": "5.18:47:42.0060000",
+          "dureedecimal": 0.0020969444444444442,
+          "facturee": false
+        },
+        "id": 126
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T22:41:13.272+01:00",
+          "stopaction": "2026-12-21T22:55:07.869+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 21,
+          "duree": "00:13:54.5970000",
+          "elapsedtime": "5.18:46:40.3210000",
+          "dureedecimal": 0.2318325,
+          "facturee": false
+        },
+        "id": 127
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T22:55:38.985+01:00",
+          "stopaction": "2026-12-21T22:55:45.442+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 21,
+          "duree": "00:00:06.4570000",
+          "elapsedtime": "5.18:32:14.6080000",
+          "dureedecimal": 0.001793611111111111,
+          "facturee": false
+        },
+        "id": 128
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T23:00:36.883+01:00",
+          "stopaction": "2026-12-21T23:00:46.076+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 20,
+          "duree": "00:00:09.1930000",
+          "elapsedtime": "5.18:27:16.7100000",
+          "dureedecimal": 0.002553611111111111,
+          "facturee": false
+        },
+        "id": 129
+      },
+      {
+        "element": {
+          "startaction": "2026-12-21T23:03:07.861+01:00",
+          "stopaction": "2026-12-21T23:03:19.01+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "00:00:11.1490000",
+          "elapsedtime": "5.18:24:45.7320000",
+          "dureedecimal": 0.0030969444444444443,
+          "facturee": false
+        },
+        "id": 130
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T09:28:56.255+01:00",
+          "stopaction": "2026-12-22T10:00:08.632+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "00:31:12.3770000",
+          "elapsedtime": "5.07:58:57.3390000",
+          "dureedecimal": 0.5201047222222223,
+          "facturee": false
+        },
+        "id": 131
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:00:18.61+01:00",
+          "stopaction": "2026-12-22T10:21:07.041+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:20:48.4310000",
+          "elapsedtime": "5.07:27:34.9840000",
+          "dureedecimal": 0.3467863888888889,
+          "facturee": false
+        },
+        "id": 132
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:01:06.496+01:00",
+          "stopaction": "2026-12-22T10:03:22.818+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:02:16.3220000",
+          "elapsedtime": "5.07:26:47.0980000",
+          "dureedecimal": 0.03786722222222222,
+          "facturee": false
+        },
+        "id": 133
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:03:29.839+01:00",
+          "stopaction": "2026-12-22T10:07:20.767+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:03:50.9280000",
+          "elapsedtime": "5.07:24:23.7550000",
+          "dureedecimal": 0.06414666666666667,
+          "facturee": false
+        },
+        "id": 134
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:07:45.834+01:00",
+          "stopaction": "2026-12-22T10:08:00.671+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:14.8370000",
+          "elapsedtime": "5.07:20:07.7610000",
+          "dureedecimal": 0.004121388888888889,
+          "facturee": false
+        },
+        "id": 135
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:21:17.333+01:00",
+          "stopaction": "2026-12-22T10:21:56.752+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:39.4190000",
+          "elapsedtime": "5.07:06:36.2620000",
+          "dureedecimal": 0.010949722222222222,
+          "facturee": false
+        },
+        "id": 136
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:22:07.259+01:00",
+          "stopaction": "2026-12-22T10:22:15.349+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:08.0900000",
+          "elapsedtime": "5.07:05:46.3360000",
+          "dureedecimal": 0.002247222222222222,
+          "facturee": false
+        },
+        "id": 137
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:23:24.812+01:00",
+          "stopaction": "2026-12-22T10:27:44.322+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:04:19.5100000",
+          "elapsedtime": "5.07:04:28.7830000",
+          "dureedecimal": 0.07208611111111111,
+          "facturee": false
+        },
+        "id": 138
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:27:52.997+01:00",
+          "stopaction": "2026-12-22T10:28:20.051+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:27.0540000",
+          "elapsedtime": "5.07:00:00.5980000",
+          "dureedecimal": 0.007515,
+          "facturee": false
+        },
+        "id": 139
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:28:27.645+01:00",
+          "stopaction": "2026-12-22T10:28:55.737+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:28.0920000",
+          "elapsedtime": "5.06:59:25.9510000",
+          "dureedecimal": 0.007803333333333333,
+          "facturee": false
+        },
+        "id": 140
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:31:29.538+01:00",
+          "stopaction": "2026-12-22T10:32:17.811+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:48.2730000",
+          "elapsedtime": "5.06:56:24.0580000",
+          "dureedecimal": 0.013409166666666666,
+          "facturee": false
+        },
+        "id": 141
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:32:44.36+01:00",
+          "stopaction": "2026-12-22T10:33:19.47+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:35.1100000",
+          "elapsedtime": "5.06:55:09.2360000",
+          "dureedecimal": 0.009752777777777779,
+          "facturee": false
+        },
+        "id": 142
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:33:29.035+01:00",
+          "stopaction": "2026-12-22T10:34:54.546+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:01:25.5110000",
+          "elapsedtime": "5.06:54:24.5610000",
+          "dureedecimal": 0.023753055555555555,
+          "facturee": false
+        },
+        "id": 143
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:36:54.908+01:00",
+          "stopaction": "2026-12-22T10:37:22.146+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:27.2380000",
+          "elapsedtime": "5.06:50:58.6890000",
+          "dureedecimal": 0.007566111111111111,
+          "facturee": false
+        },
+        "id": 144
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:38:02.015+01:00",
+          "stopaction": "2026-12-22T11:06:06.451+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:28:04.4360000",
+          "elapsedtime": "5.06:49:51.5820000",
+          "dureedecimal": 0.46789888888888886,
+          "facturee": false
+        },
+        "id": 145
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:47:31.968+01:00",
+          "stopaction": "2026-12-22T10:48:17.656+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:45.6880000",
+          "elapsedtime": "5.06:40:21.6290000",
+          "dureedecimal": 0.012691111111111111,
+          "facturee": false
+        },
+        "id": 146
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:48:59.9+01:00",
+          "stopaction": "2026-12-22T10:50:01.877+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:01:01.9770000",
+          "elapsedtime": "5.06:38:53.6970000",
+          "dureedecimal": 0.017215833333333333,
+          "facturee": false
+        },
+        "id": 147
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T10:58:48.235+01:00",
+          "stopaction": "2026-12-22T10:59:02.178+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -1,
+          "duree": "00:00:13.9430000",
+          "elapsedtime": "5.06:29:05.3630000",
+          "dureedecimal": 0.0038730555555555554,
+          "facturee": false
+        },
+        "id": 148
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T14:43:59.421+01:00",
+          "stopaction": "2026-12-22T14:44:29.898+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 31,
+          "duree": "00:00:30.4770000",
+          "elapsedtime": "5.02:43:54.1770000",
+          "dureedecimal": 0.008465833333333334,
+          "facturee": false
+        },
+        "id": 149
+      },
+      {
+        "element": {
+          "startaction": "2026-12-22T16:42:27",
+          "stopaction": "2026-12-22T16:43:31",
+          "started": true,
+          "stopped": true,
+          "idtarif": 32,
+          "duree": "00:01:04",
+          "elapsedtime": "5.00:45:26.5980000",
+          "dureedecimal": 0.017777777777777778,
+          "facturee": false
+        },
+        "id": 150
+      },
+      {
+        "element": {
+          "startaction": "2026-12-24T12:56:57.89+01:00",
+          "stopaction": "2026-12-24T12:57:01.489+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 13,
+          "duree": "00:00:03.5990000",
+          "elapsedtime": "3.04:30:55.7080000",
+          "dureedecimal": 0.0009997222222222222,
+          "facturee": false
+        },
+        "id": 151
+      },
+      {
+        "element": {
+          "startaction": "2026-12-24T21:17:16.146+01:00",
+          "stopaction": "2026-12-24T21:17:19.612+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": -3,
+          "duree": "00:00:03.4660000",
+          "elapsedtime": "2.20:10:37.4520000",
+          "dureedecimal": 0.0009627777777777778,
+          "facturee": false
+        },
+        "id": 152
+      },
+      {
+        "element": {
+          "startaction": "2026-12-24T21:44:52.02+01:00",
+          "stopaction": "2026-12-24T21:44:54.393+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 20,
+          "duree": "00:00:02.3730000",
+          "elapsedtime": "2.19:43:01.5790000",
+          "dureedecimal": 0.0006591666666666666,
+          "facturee": false
+        },
+        "id": 153
+      },
+      {
+        "element": {
+          "startaction": "2026-12-24T21:53:12.273+01:00",
+          "stopaction": "2026-12-24T21:53:20.643+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 20,
+          "duree": "00:00:08.3700000",
+          "elapsedtime": "2.19:34:41.3260000",
+          "dureedecimal": 0.002325,
+          "facturee": false
+        },
+        "id": 154
+      },
+      {
+        "element": {
+          "startaction": "2026-12-24T21:54:27.782+01:00",
+          "stopaction": "2026-12-25T11:29:10.734+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 31,
+          "duree": "13:34:42.9520000",
+          "elapsedtime": "2.19:33:25.8170000",
+          "dureedecimal": 13.578597777777778,
+          "facturee": false
+        },
+        "id": 155
+      },
+      {
+        "element": {
+          "startaction": "2026-12-25T11:32:42.081+01:00",
+          "stopaction": "2026-12-25T11:32:44.903+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 20,
+          "duree": "00:00:02.8220000",
+          "elapsedtime": "2.05:55:11.5180000",
+          "dureedecimal": 0.0007838888888888889,
+          "facturee": false
+        },
+        "id": 156
+      },
+      {
+        "element": {
+          "startaction": "2026-12-25T11:42:32.695+01:00",
+          "stopaction": "2026-12-25T11:42:45.799+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 31,
+          "duree": "00:00:13.1040000",
+          "elapsedtime": "2.05:45:20.9040000",
+          "dureedecimal": 0.00364,
+          "facturee": false
+        },
+        "id": 157
+      },
+      {
+        "element": {
+          "startaction": "2026-12-25T11:42:50.94+01:00",
+          "stopaction": "2026-12-25T11:43:08.727+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 21,
+          "duree": "00:00:17.7870000",
+          "elapsedtime": "2.05:45:02.6600000",
+          "dureedecimal": 0.0049408333333333335,
+          "facturee": false
+        },
+        "id": 158
+      },
+      {
+        "element": {
+          "startaction": "2026-12-25T13:48:44.805+01:00",
+          "stopaction": "2026-12-25T13:48:48.563+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 34,
+          "duree": "00:00:03.7580000",
+          "elapsedtime": "2.03:39:08.7950000",
+          "dureedecimal": 0.001043888888888889,
+          "facturee": false
+        },
+        "id": 159
+      },
+      {
+        "element": {
+          "startaction": "2026-12-25T13:55:57.151+01:00",
+          "stopaction": "2026-12-25T13:58:04.381+01:00",
+          "started": true,
+          "stopped": true,
+          "idtarif": 35,
+          "duree": "00:02:07.2300000",
+          "elapsedtime": "2.03:31:56.4490000",
+          "dureedecimal": 0.03534166666666667,
+          "facturee": false
+        },
+        "id": 160
+      }
+    ]
+  },
+  "couleurs": {
+    "nextid": 15,
+    "liste": [
+      {
+        "element": {
+          "htmlcolor": "#8596B2"
+        },
+        "id": 0
+      },
+      {
+        "element": {
+          "htmlcolor": "#E8457E"
+        },
+        "id": 1
+      },
+      {
+        "element": {
+          "htmlcolor": "#FFFFFF"
+        },
+        "id": 2
+      },
+      {
+        "element": {
+          "htmlcolor": "#FFFFFF"
+        },
+        "id": 3
+      },
+      {
+        "element": {
+          "htmlcolor": "#EBF3AA"
+        },
+        "id": 4
+      },
+      {
+        "element": {
+          "htmlcolor": "#E7E3D0"
+        },
+        "id": 5
+      },
+      {
+        "element": {
+          "htmlcolor": "#E8457E"
+        },
+        "id": 6
+      },
+      {
+        "element": {
+          "htmlcolor": "#C7D2F5"
+        },
+        "id": 7
+      },
+      {
+        "element": {
+          "htmlcolor": "#E1C7C7"
+        },
+        "id": 8
+      },
+      {
+        "element": {
+          "htmlcolor": "#FA1E05"
+        },
+        "id": 9
+      },
+      {
+        "element": {
+          "htmlcolor": "#E8457E"
+        },
+        "id": 10
+      },
+      {
+        "element": {
+          "htmlcolor": "#BBD3D8"
+        },
+        "id": 11
+      },
+      {
+        "element": {
+          "htmlcolor": "#ABE4F7"
+        },
+        "id": 12
+      },
+      {
+        "element": {
+          "htmlcolor": "#D09AB2"
+        },
+        "id": 13
+      },
+      {
+        "element": {
+          "htmlcolor": "#80FFD4"
+        },
+        "id": 14
+      }
+    ]
+  },
+  "jobtypes": {
+    "nextid": 4,
+    "liste": [
+      {
+        "element": {
+          "name": "Gratuit"
+        },
+        "id": 0
+      },
+      {
+        "element": {
+          "name": "devis"
+        },
+        "id": 1
+      },
+      {
+        "element": {
+          "name": "dossier mairie"
+        },
+        "id": 2
+      },
+      {
+        "element": {
+          "name": "visuels"
+        },
+        "id": 3
+      }
+    ]
+  },
+  "tarifs": {
+    "nextid": 36,
+    "liste": [
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 1,
+          "idforlevel": 3,
+          "tauxhoraire": 0,
+          "phase": null
+        },
+        "id": 0
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 2,
+          "tauxhoraire": 0,
+          "phase": null
+        },
+        "id": 1
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 2,
+          "idforlevel": 27,
+          "tauxhoraire": 0,
+          "phase": null
+        },
+        "id": 2
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 27,
+          "idforlevel": 0,
+          "tauxhoraire": 0,
+          "phase": null
+        },
+        "id": 3
+      },
+      {
+        "element": {
+          "idjobtype": 1,
+          "level": 1,
+          "idforlevel": 3,
+          "tauxhoraire": 2,
+          "phase": null
+        },
+        "id": 4
+      },
+      {
+        "element": {
+          "idjobtype": 2,
+          "level": 1,
+          "idforlevel": 3,
+          "tauxhoraire": 7,
+          "phase": null
+        },
+        "id": 5
+      },
+      {
+        "element": {
+          "idjobtype": 2,
+          "level": 0,
+          "idforlevel": 2,
+          "tauxhoraire": 0,
+          "phase": null
+        },
+        "id": 6
+      },
+      {
+        "element": {
+          "idjobtype": 1,
+          "level": 0,
+          "idforlevel": 2,
+          "tauxhoraire": 5,
+          "phase": null
+        },
+        "id": 7
+      },
+      {
+        "element": {
+          "idjobtype": 3,
+          "level": 0,
+          "idforlevel": 2,
+          "tauxhoraire": 12,
+          "phase": null
+        },
+        "id": 8
+      },
+      {
+        "element": {
+          "idjobtype": 3,
+          "level": 1,
+          "idforlevel": 3,
+          "tauxhoraire": 3.5,
+          "phase": null
+        },
+        "id": 9
+      },
+      {
+        "element": {
+          "idjobtype": 3,
+          "level": 2,
+          "idforlevel": 27,
+          "tauxhoraire": 5,
+          "phase": null
+        },
+        "id": 10
+      },
+      {
+        "element": {
+          "idjobtype": 1,
+          "level": 2,
+          "idforlevel": 27,
+          "tauxhoraire": 0,
+          "phase": null
+        },
+        "id": 11
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 2,
+          "idforlevel": 29,
+          "tauxhoraire": 10,
+          "phase": null
+        },
+        "id": 12
+      },
+      {
+        "element": {
+          "idjobtype": 2,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 40,
+          "phase": null
+        },
+        "id": 13
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 8,
+          "phase": null
+        },
+        "id": 14
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 1,
+          "tauxhoraire": 35,
+          "phase": null
+        },
+        "id": 15
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 2,
+          "idforlevel": 98,
+          "tauxhoraire": 12,
+          "phase": null
+        },
+        "id": 16
+      },
+      {
+        "element": {
+          "idjobtype": 1,
+          "level": 2,
+          "idforlevel": 98,
+          "tauxhoraire": 12,
+          "phase": null
+        },
+        "id": 17
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 5,
+          "tauxhoraire": 12,
+          "phase": null
+        },
+        "id": 18
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 1,
+          "idforlevel": 0,
+          "tauxhoraire": 9,
+          "phase": null
+        },
+        "id": 19
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 11,
+          "phase": ""
+        },
+        "id": 20
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 90,
+          "phase": "phase 1"
+        },
+        "id": 21
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 0,
+          "phase": "test1"
+        },
+        "id": 22
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 1,
+          "idforlevel": 1,
+          "tauxhoraire": 20,
+          "phase": "devis"
+        },
+        "id": 23
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 2,
+          "idforlevel": 118,
+          "tauxhoraire": 0,
+          "phase": "devis"
+        },
+        "id": 24
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 0,
+          "phase": "lom"
+        },
+        "id": 25
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 0,
+          "phase": "iuui"
+        },
+        "id": 26
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 0,
+          "phase": "iuuis"
+        },
+        "id": 27
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 0,
+          "phase": "iuuism"
+        },
+        "id": 28
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 0,
+          "phase": "jjt"
+        },
+        "id": 29
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 0,
+          "phase": "jjt3"
+        },
+        "id": 30
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 0,
+          "phase": "jjt5"
+        },
+        "id": 31
+      },
+      {
+        "element": {
+          "idjobtype": 1,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 0,
+          "phase": "initial"
+        },
+        "id": 32
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 11,
+          "phase": "njjj"
+        },
+        "id": 33
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 6,
+          "phase": "h"
+        },
+        "id": 34
+      },
+      {
+        "element": {
+          "idjobtype": 0,
+          "level": 0,
+          "idforlevel": 0,
+          "tauxhoraire": 69,
+          "phase": "f"
+        },
+        "id": 35
+      }
+    ]
+  }
+}
