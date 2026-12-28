@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "cOnC6QLB",
+  "version": "fAPpaC+J",
   "assets": [
     {
       "hash": "sha256-wR/9luKrtwU05c0gZaFIS8i71M5Vv9RwUaXApxGhg14=",
@@ -42,8 +42,8 @@ self.assetsManifest = {
       "url": "_framework/Microsoft.Extensions.Configuration.Json.31nnq7pt8d.wasm"
     },
     {
-      "hash": "sha256-pjFKIz+EoyoSXlx1fE57a51VV3ichGy4mLZ6y0HIq5Y=",
-      "url": "_framework/Microsoft.Extensions.DependencyInjection.Abstractions.az7dge0b1d.wasm"
+      "hash": "sha256-Rj88ys+t8T2/eycTz7HYBm1CtxSRadRl4b0ck1u69gM=",
+      "url": "_framework/Microsoft.Extensions.DependencyInjection.Abstractions.2ucvegq32i.wasm"
     },
     {
       "hash": "sha256-GQEf8bhuEy81l/eQ3uRZ7dullb2ZTiNevll0FBauqC8=",
@@ -198,6 +198,10 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.sqtsbfbg9z.js"
     },
     {
+      "hash": "sha256-noA5uciR7WCWdl6czYCGDlrQYkV+pnLWdA3cyFohl34=",
+      "url": "_framework/dotnet.mboposjcuz.js"
+    },
+    {
       "hash": "sha256-SdDlvEu8c0iHGxmLq87F729/b/ZV4MXsRiYPEBeHugI=",
       "url": "_framework/dotnet.native.bbiwzaak48.js"
     },
@@ -208,10 +212,6 @@ self.assetsManifest = {
     {
       "hash": "sha256-CV91s0qrgeRX6YQJtZMc3TAjlZUHYJFvXPEmv2nIgjE=",
       "url": "_framework/dotnet.runtime.l54crp4aof.js"
-    },
-    {
-      "hash": "sha256-RNdKzd6DqAAH9kgZFN1EqexrZinAW6dEwNZ1XRjNno8=",
-      "url": "_framework/dotnet.sya7on5q8p.js"
     },
     {
       "hash": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -226,8 +226,8 @@ self.assetsManifest = {
       "url": "_framework/icudt_no_CJK.lfu7j35m59.dat"
     },
     {
-      "hash": "sha256-DS2Z+I+C36BXsaEG9LJ/GTyjMdk3KcaKx+1HNfbWSFY=",
-      "url": "_framework/timespent.t4avsjet7h.wasm"
+      "hash": "sha256-iYUu4KfgcevV/D9bwWDwZiBU8jXV/JGRmgT1Vj1xaeI=",
+      "url": "_framework/timespent.rbxzfy759h.wasm"
     },
     {
       "hash": "sha256-HpaH4LFPu/tqTa+vf+Zv5CVKdgAQ+c/1a2VgmJQhmlc=",
@@ -246,7 +246,7 @@ self.assetsManifest = {
       "url": "icon-512.png"
     },
     {
-      "hash": "sha256-bZhA9YZKok3GUf1uFz0LHIRQsvBo7qUiCYSY7lzahSg=",
+      "hash": "sha256-LsPlv9xq5ZLtoj8oPBlBzB2RnIQulF5OnXMJTrOr2ug=",
       "url": "index.html"
     },
     {
